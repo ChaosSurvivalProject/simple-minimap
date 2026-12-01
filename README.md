@@ -1,3 +1,17 @@
+> # ⛔ 本仓库已停更 / DEPRECATED
+>
+> **本仓库已停止维护，功能已合并进正式项目 [StarRealm](https://github.com/ChaosSurvivalProject/StarRealm)。**
+>
+> 极简 2D 小地图（地形色块采样、探索持久化、地点标记、行游程 HUD 渲染）已完整并入 StarRealm 的 Fabric 客户端，并与服务端权威的国家/阵营归属数据叠加为同一张地图；同时新增了 **3D 等距视图**（V 键切换）、视锥裁剪与 LRU 有界缓存（支撑大规模区块场景）、色盲图案（B 键）。本仓库不再接受新功能与 PR。
+>
+> - 🆕 新仓库：**https://github.com/ChaosSurvivalProject/StarRealm**
+> - 📦 可下载生成物：新仓库 Releases（`starrealm-fabric-1.0.0.jar` 客户端，含合并后的 2D/3D 地图）
+> - 📖 玩法与迁移说明：新仓库 README「小地图按键」章节
+> - ⌨️ 新按键：`M` 地图 · `V` 2D/3D · `B` 色盲 · `G` 地点标记
+
+
+---
+
 > ## 星穹旅驿出品 · Chaos Survival Project
 > 
 > 本插件/模组由 **星穹旅驿（Chaos Survival Project）** 团队开发维护。
